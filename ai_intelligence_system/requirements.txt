@@ -1,0 +1,19 @@
+# Core dependencies
+requests>=2.31.0
+feedparser>=6.0.10
+
+# LLM API
+openai>=1.0.0
+
+# Content extraction
+youtube-transcript-api>=0.6.0
+arxiv>=1.4.8
+PyPDF2>=3.0.0
+beautifulsoup4>=4.12.0
+playwright>=1.40.0
+
+# Data handling
+python-dateutil>=2.8.2
+python-dotenv>=1.0.0
+
+

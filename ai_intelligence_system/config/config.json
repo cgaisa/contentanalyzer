@@ -1,0 +1,20 @@
+{
+  "llm": {
+    "model": "gpt-4",
+    "temperature": 0.1,
+    "api_key_env": "OPENAI_API_KEY"
+  },
+  "preferences": {
+    "short_term_days": 14,
+    "long_term_days": 90,
+    "learning_enabled": true
+  },
+  "reporting": {
+    "output_format": "both",
+    "max_items_per_table": 10
+  }
+}
+
+
+
+
